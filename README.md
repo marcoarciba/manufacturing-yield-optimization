@@ -1,7 +1,16 @@
-# Scrap_Characterization
+# Scrap_Characterization - **Better algorithms cannot compensate for poor data quality.**
 Statistical modeling project for steel scrap yield analysis using Multiple Linear Regression, PCA, PLS, Ridge, and Lasso. Focused on model diagnostics, data quality assessment, simulation, and predictive analytics within a real manufacturing environment.
 
-# Steel Scrap Yield Modeling
+# Manufacturing Yield Optimization & Process Analytics
+
+# Executive Summary
+
+This project investigates the relationship between raw material composition and production yield in a steel manufacturing environment.
+
+Using statistical modeling, dimensionality reduction, and simulation-based validation, the analysis explores whether production outcomes can be explained and predicted from scrap composition while identifying the operational and data-quality factors that influence model performance.
+
+Although predictive performance remained limited on real-world production data, the project revealed critical process and data-quality insights that support future optimization initiatives and improve confidence in manufacturing decision-making.
+
 
 ## Overview
 
@@ -16,6 +25,29 @@ Beyond predictive performance, the project served as an opportunity to apply sta
 Steel production processes use different combinations of scrap materials as raw inputs. The goal of this project was to understand how variations in scrap composition affected the final production yield and to identify the variables that had the greatest impact on process performance.
 
 A secondary objective was to evaluate whether predictive models could be used to estimate yield and support operational decision-making.
+
+---
+
+# Business Value
+
+Understanding yield variability can have significant operational and financial implications in manufacturing environments.
+
+Potential business benefits include:
+
+- Improved raw material utilization.
+- Improved production planning.
+- Identification of high-variability material sources.
+- Better understanding of process drivers.
+- Support for yield optimization initiatives.
+- Earlier identification of data quality issues affecting operational decisions.
+
+---
+
+# Operational Context
+
+Yield performance directly impacts manufacturing efficiency, material utilization, production costs, and process stability.
+
+The project was designed not only as a predictive exercise but also as an investigative framework to understand which process variables contribute most significantly to yield variation and where operational uncertainty originates.
 
 ---
 
@@ -93,20 +125,42 @@ Different model configurations were compared to identify the best balance betwee
 
 ---
 
-## Results
+# Results
 
-The project identified several statistically relevant relationships within the process and generated useful operational insights.
+The analysis successfully identified meaningful relationships within the manufacturing process and generated valuable operational insights.
 
-However, predictive performance on real production data remained limited, with maximum observed R² values near 0.25.
+However, predictive performance remained limited when applied to real production data, with the best-performing models achieving R² values near 0.25.
 
-Interestingly, controlled simulations produced significantly stronger results, suggesting that model limitations were likely associated with:
+Controlled simulation environments produced significantly stronger results, suggesting that the primary limitations were not algorithmic but instead related to:
 
-- Data quality issues
-- Sampling inconsistencies
-- Measurement variability
-- Unobserved process factors
+- Data quality issues.
+- Sampling inconsistencies.
+- Measurement variability.
+- Unobserved process factors.
 
-Rather than indicating a modeling failure, the results highlighted the importance of understanding the data-generation process before increasing model complexity.
+These findings shifted the focus from model complexity toward process understanding and data quality improvement.
+
+---
+
+# Business Impact
+
+The project demonstrated that improving manufacturing outcomes does not always require more complex models.
+
+Key outcomes included:
+
+✅ Identification of critical process variables.
+
+✅ Detection of data quality limitations affecting model performance.
+
+✅ Validation of statistical modeling assumptions.
+
+✅ Improved understanding of yield variability.
+
+✅ Support for future process optimization initiatives.
+
+✅ Evidence that data quality improvement should precede model complexity increases.
+
+The analysis provided a clearer understanding of where future investments in process monitoring, data collection, and operational controls could generate the greatest value.
 
 ---
 
@@ -124,21 +178,37 @@ Key lessons included:
 
 ---
 
-## Skills Demonstrated
+# Skills Demonstrated
 
-- Statistical Modeling
+## Manufacturing Analytics
+
+- Yield Analysis
+- Process Analytics
+- Manufacturing Intelligence
+- Operational Data Analysis
+
+## Statistical Modeling
+
 - Multiple Linear Regression
-- Machine Learning Fundamentals
-- Predictive Analytics
 - PCA
 - Partial Least Squares (PLS)
-- Feature Selection
+- Ridge Regression
+- Lasso Regression
+
+## Data Quality & Validation
+
+- Model Diagnostics
 - Data Quality Assessment
 - Residual Analysis
-- Model Validation
-- Industrial Analytics
-- Problem Solving
+- Statistical Assumption Testing
 
+## Decision Support
+
+- Root Cause Investigation
+- Process Understanding
+- Yield Optimization Analysis
+- Data-Driven Recommendations
+  
 ---
 
 ## Final Reflection
