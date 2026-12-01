@@ -228,3 +228,13 @@ Potential next steps for this project include:
 - Additional process variables
 - Non-linear modeling approaches
 - Ensemble methods for comparison
+
+---
+
+## Author
+
+Marco Arciba
+
+**Senior Data Scientist | Forecasting, Decision Science, Industrial AI & Optimization**
+
+*Turning Data into Business Decisions*
